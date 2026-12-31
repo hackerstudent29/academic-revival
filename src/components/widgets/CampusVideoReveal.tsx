@@ -30,10 +30,10 @@ export function CampusVideoReveal() {
   return (
     <section ref={sectionRef} className="relative w-full z-0 pointer-events-none section-content-visibility">
       <div className="absolute left-0 right-0 h-[300vh] -top-[100vh] -z-10">
-        <div className="sticky top-0 h-screen w-full overflow-hidden bg-black flex items-center justify-center transform-gpu will-change-transform">
+        <div className="sticky top-0 h-[100dvh] w-full overflow-hidden bg-black flex items-center justify-center transform-gpu will-change-transform">
           <video
             ref={videoRef}
-            className="w-full h-full min-h-screen min-w-full object-cover mx-auto transform-gpu"
+            className="w-full h-full min-h-[100dvh] min-w-full object-cover object-center scale-[1.15] mx-auto transform-gpu"
             autoPlay
             muted
             loop

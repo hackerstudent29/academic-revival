@@ -385,7 +385,7 @@ function UnifiedResearchPage() {
         }}
       />
 
-      <div className="flex-1 pt-0 md:pt-1">
+      <div className="flex-1 pt-0">
         {/* HERO BANNER: Modeled exactly on Placement Page Recruiters & Tiers Showcase */}
         <section className="relative w-full overflow-hidden bg-[#18181B] min-h-[300px] sm:min-h-[340px] md:min-h-[400px] flex flex-col justify-end">
           <div className="absolute inset-0 z-0">

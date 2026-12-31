@@ -132,7 +132,7 @@ export const Route = createFileRoute("/student-life_/student-hub")({
 
 function StudentHubPage() {
   return (
-    <main className="min-h-screen bg-white dark:bg-[#121214] text-foreground font-libre antialiased flex flex-col selection:bg-primary selection:text-white pt-0 md:pt-1">
+    <main className="min-h-screen bg-white dark:bg-[#121214] text-foreground font-libre antialiased flex flex-col selection:bg-primary selection:text-white pt-0">
       <div className="flex-1">
         {/* ========================================================================= */}
         {/* 2. DYNAMIC HERO BANNER: Institution-Style Theme-Adaptive Banner           */}

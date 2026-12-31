@@ -108,7 +108,7 @@ export function AccreditationsPage() {
   const Icon = activeData.icon;
 
   return (
-    <main className="bg-white dark:bg-[#121214] text-foreground min-h-screen font-libre antialiased pt-0 md:pt-1 transition-colors">
+    <main className="bg-white dark:bg-[#121214] text-foreground min-h-screen font-libre antialiased pt-0 transition-colors">
       {/* Integrated Header & Tabs */}
       <section className="relative border-b border-border bg-white dark:bg-[#121214] pt-4 md:pt-6 transition-colors">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-12">

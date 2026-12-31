@@ -142,7 +142,7 @@ export function HostelPage() {
         onTitleClick={handleTitleClick}
       />
 
-      <div className="flex-1 pt-0 md:pt-1">
+      <div className="flex-1 pt-0">
         {/* ========================================================================= */}
         {/* 2. HERO BANNER: Modeled Exactly on Placement Page Campus Placements Tab   */}
         {/* ========================================================================= */}

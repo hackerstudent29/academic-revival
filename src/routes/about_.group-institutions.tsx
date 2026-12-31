@@ -44,7 +44,7 @@ const southernInstitutions = [
 
 export function GroupOfInstitutionsPage() {
   return (
-    <main className="bg-white dark:bg-[#121214] text-foreground min-h-screen pt-0 md:pt-1 font-libre selection:bg-primary selection:text-white">
+    <main className="bg-white dark:bg-[#121214] text-foreground min-h-screen pt-0 font-libre selection:bg-primary selection:text-white">
       {/* ========================================================================= */}
       {/* 1. HERO BANNER: Title Docked Flush with Hero Section End                  */}
       {/* ========================================================================= */}

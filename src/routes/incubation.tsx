@@ -1261,7 +1261,7 @@ export function IncubationPage() {
         onTitleClick={handleTitleClick}
       />
 
-      <div className="flex-1 pt-0 md:pt-1">
+      <div className="flex-1 pt-0">
         {/* ================================================================= */}
         {/* HERO BANNER: Standard MSAJCE Hero (Title Docked Flush at Bottom) */}
         {/* ================================================================= */}

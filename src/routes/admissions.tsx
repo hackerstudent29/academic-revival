@@ -200,7 +200,7 @@ export function AdmissionsHubPage() {
       ];
 
   return (
-    <main className="bg-white dark:bg-[#121214] text-foreground font-libre antialiased selection:bg-primary selection:text-white min-h-screen pt-0 md:pt-1 transition-colors">
+    <main className="bg-white dark:bg-[#121214] text-foreground font-libre antialiased selection:bg-primary selection:text-white min-h-screen pt-0 transition-colors">
       {/* ========================================================================= */}
       {/* 1. HERO BANNER: Authentic Campus Photography with Docked Flush Title      */}
       {/* ========================================================================= */}

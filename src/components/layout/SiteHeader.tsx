@@ -294,7 +294,7 @@ export function SiteHeader() {
       setIsScrolled(scrolled);
       setHeaderScrolled(scrolled);
     }
-    
+
     // Always keep header visible and fixed when scrolling
     if (isHeaderHidden) {
       setHeaderHidden(false);
@@ -354,8 +354,8 @@ export function SiteHeader() {
     <>
       <motion.header
         variants={{
-          visible: { 
-            y: "0%", 
+          visible: {
+            y: "0%",
             opacity: 1,
             transition: {
               type: "spring",
@@ -364,8 +364,8 @@ export function SiteHeader() {
               mass: 0.8
             }
           },
-          hidden: { 
-            y: "-100%", 
+          hidden: {
+            y: "-100%",
             opacity: 0,
             transition: {
               duration: 0.25,
@@ -374,13 +374,11 @@ export function SiteHeader() {
           }
         }}
         animate={isHeaderHidden ? "hidden" : "visible"}
-        className={`sticky top-0 z-50 w-full border-b transition-colors duration-300 ${
-          isHeaderHidden ? "pointer-events-none" : ""
-        } ${
-          active || moreOpen || isScrolled 
-            ? "border-border/80 dark:border-white/10 bg-background/80 dark:bg-[#121214]/80 backdrop-blur-xl shadow-xs" 
+        className={`sticky top-0 z-50 w-full border-b transition-colors duration-300 ${isHeaderHidden ? "pointer-events-none" : ""
+          } ${active || moreOpen || isScrolled
+            ? "border-border/80 dark:border-white/10 bg-background/80 dark:bg-[#121214]/80 backdrop-blur-xl shadow-xs"
             : "border-border/80 dark:border-white/10 bg-background/80 dark:bg-[#121214]/80 backdrop-blur-xl"
-        }`}
+          }`}
         onMouseLeave={handleMouseLeaveNav}
         onMouseEnter={() => {
           if (leaveTimeoutRef.current) {
@@ -389,20 +387,20 @@ export function SiteHeader() {
           }
         }}
       >
-        <div className="mx-auto flex max-w-[1440px] h-[58px] md:h-[70px] items-center justify-between gap-4 lg:gap-6 px-4 md:px-8 xl:px-12">
-          <div className="flex-1 lg:flex-none flex items-center min-w-[160px] sm:min-w-[200px] md:min-w-[240px] lg:min-w-[280px]">
+        <div className="mx-auto flex max-w-[1440px] h-[56px] md:h-[64px] items-center justify-between gap-3 lg:gap-5 px-4 md:px-8 xl:px-12">
+          <div className="flex-1 lg:flex-none flex items-center min-w-0">
             <Link to="/" className="flex items-center w-full" onClick={closeAll}>
               <img
-                src="/logos/msajce-header-combined-hd.png?v=2"
+                src="/logos/MSAJCE-Jubilee-Compact.webp"
                 alt="MSAJCE Logo"
-                className="h-9 sm:h-10 md:h-11 lg:h-12 w-auto max-w-[240px] sm:max-w-[280px] md:max-w-[320px] lg:max-w-[360px] object-contain origin-left"
+                className="h-10 sm:h-11 md:h-[50px] lg:h-[50px] xl:h-[54px] w-auto max-w-[270px] sm:max-w-[350px] md:max-w-[420px] lg:max-w-[350px] xl:max-w-[430px] 2xl:max-w-[480px] object-contain object-left"
               />
             </Link>
           </div>
 
           <nav className="hidden items-center gap-2 lg:gap-2.5 xl:gap-5 2xl:gap-7 lg:flex" aria-label="Main navigation">
             {nav.map((item) => {
-              const isRouteActive = item.to 
+              const isRouteActive = item.to
                 ? (location.pathname === item.to || (item.to !== "/" && location.pathname.startsWith(item.to)))
                 : (item.cols ? item.cols.some(col => col.links.some(l => l.to && (location.pathname === l.to || (l.to !== "/" && location.pathname.startsWith(l.to))))) : false);
               const isActive = active === item.id || isRouteActive;
@@ -414,15 +412,13 @@ export function SiteHeader() {
                   onMouseEnter={() => handleMouseEnterItem(item.id)}
                   onClick={() => setActive((c) => (c === item.id ? null : item.id))}
                   aria-expanded={active === item.id}
-                  className={`relative py-2 whitespace-nowrap text-[11px] xl:text-[13px] font-bold uppercase tracking-[0.03em] xl:tracking-[0.04em] font-oswald transition-colors duration-200 ${
-                    isActive ? "text-primary" : "text-foreground hover:text-primary"
-                  }`}
+                  className={`relative py-2 whitespace-nowrap text-[11px] xl:text-[13px] font-bold uppercase tracking-[0.03em] xl:tracking-[0.04em] font-oswald transition-colors duration-200 ${isActive ? "text-primary" : "text-foreground hover:text-primary"
+                    }`}
                 >
                   {item.label}
                   <span
-                    className={`absolute -bottom-0.5 left-0 h-[2px] bg-primary transition-all duration-300 ${
-                      isActive ? "w-full" : "w-0"
-                    }`}
+                    className={`absolute -bottom-0.5 left-0 h-[2px] bg-primary transition-all duration-300 ${isActive ? "w-full" : "w-0"
+                      }`}
                   />
                 </button>
               ) : (
@@ -430,15 +426,13 @@ export function SiteHeader() {
                   key={item.id}
                   to={item.to}
                   onMouseEnter={() => setActive(null)}
-                  className={`relative py-2 whitespace-nowrap text-[11px] xl:text-[13px] font-bold uppercase tracking-[0.03em] xl:tracking-[0.04em] font-oswald transition-colors duration-200 hover:text-primary ${
-                    isActive ? "text-primary" : "text-foreground"
-                  }`}
+                  className={`relative py-2 whitespace-nowrap text-[11px] xl:text-[13px] font-bold uppercase tracking-[0.03em] xl:tracking-[0.04em] font-oswald transition-colors duration-200 hover:text-primary ${isActive ? "text-primary" : "text-foreground"
+                    }`}
                 >
                   {item.label}
                   <span
-                    className={`absolute -bottom-0.5 left-0 h-[2px] bg-primary transition-all duration-300 ${
-                      isActive ? "w-full" : "w-0"
-                    }`}
+                    className={`absolute -bottom-0.5 left-0 h-[2px] bg-primary transition-all duration-300 ${isActive ? "w-full" : "w-0"
+                      }`}
                   />
                 </Link>
               );
@@ -474,7 +468,7 @@ export function SiteHeader() {
         </div>
 
         {/* Apple-style dropdown menu */}
-        <div 
+        <div
           className="absolute left-0 top-full hidden w-full lg:block z-20"
           onMouseEnter={() => {
             if (leaveTimeoutRef.current) {
@@ -514,10 +508,10 @@ export function SiteHeader() {
                     </Link>
                   </motion.div>
                   <div className={`grid gap-x-10 gap-y-12 ${activeItem.cols!.length === 1 ? "grid-cols-1" :
-                      activeItem.cols!.length === 2 ? "grid-cols-2" :
-                        activeItem.cols!.length === 3 ? "grid-cols-3" :
-                          activeItem.cols!.length === 4 ? "grid-cols-2 xl:grid-cols-4" :
-                            "grid-cols-2 lg:grid-cols-3"
+                    activeItem.cols!.length === 2 ? "grid-cols-2" :
+                      activeItem.cols!.length === 3 ? "grid-cols-3" :
+                        activeItem.cols!.length === 4 ? "grid-cols-2 xl:grid-cols-4" :
+                          "grid-cols-2 lg:grid-cols-3"
                     }`}>
                     {activeItem.cols!.map((col, idx) => (
                       <motion.div
@@ -554,7 +548,7 @@ export function SiteHeader() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.24, ease: APPLE_EASE }}
             onClick={() => setActive(null)}
-            className="fixed inset-0 top-[58px] md:top-[70px] z-[48] bg-black/25 dark:bg-black/50 backdrop-blur-md cursor-pointer"
+            className="fixed inset-0 top-[56px] md:top-[64px] z-[48] bg-black/25 dark:bg-black/50 backdrop-blur-md cursor-pointer"
             style={{ willChange: "opacity" }}
           />
         )}
@@ -588,12 +582,12 @@ export function SiteHeader() {
             className="fixed right-0 top-0 z-[99990] w-full sm:max-w-[420px] lg:max-w-[380px] h-[100dvh] bg-background dark:bg-[#121214] flex flex-col border-l border-border dark:border-white/10 shadow-2xl overflow-hidden"
           >
             {/* Integrated Top Header Bar */}
-            <div className="flex h-[58px] md:h-[70px] items-center justify-between px-5 md:px-7 border-b border-border dark:border-white/10 shrink-0 bg-background dark:bg-[#121214]">
-              <Link to="/" onClick={closeAll} className="flex items-center">
+            <div className="flex h-[56px] md:h-[64px] items-center justify-between px-5 md:px-7 border-b border-border dark:border-white/10 shrink-0 bg-background dark:bg-[#121214]">
+              <Link to="/" onClick={closeAll} className="flex items-center min-w-0">
                 <img
-                  src="/logos/msajce-header-combined-hd.png?v=2"
+                  src="/logos/MSAJCE-Jubilee-Compact.webp"
                   alt="MSAJCE Logo"
-                  className="h-8 md:h-9 w-auto max-w-[200px] object-contain"
+                  className="h-10 sm:h-11 w-auto max-w-[260px] sm:max-w-[300px] object-contain object-left"
                 />
               </Link>
               <button
@@ -619,128 +613,128 @@ export function SiteHeader() {
                       transition={{ duration: 0.2 }}
                       className="w-full"
                     >
-                    {/* Main Navigation Links */}
-                    <div className="mb-8 font-oswald">
-                      {nav.map((item) => (
-                        <div key={item.id} className="border-b border-foreground/10 last:border-b-0">
-                          {item.cols ? (
+                      {/* Main Navigation Links */}
+                      <div className="mb-8 font-oswald">
+                        {nav.map((item) => (
+                          <div key={item.id} className="border-b border-foreground/10 last:border-b-0">
+                            {item.cols ? (
+                              <button
+                                type="button"
+                                onClick={() => setActivePanel(item.id)}
+                                className="flex w-full items-center justify-between py-4 text-[15px] font-bold uppercase tracking-widest text-foreground/80 hover:text-primary font-oswald"
+                              >
+                                {item.label}
+                                <span className="text-xl leading-none font-sans">›</span>
+                              </button>
+                            ) : (
+                              <Link to={item.to} onClick={closeAll} className="block py-4 text-[15px] font-bold uppercase tracking-widest text-foreground/80 hover:text-primary font-oswald">
+                                {item.label}
+                              </Link>
+                            )}
+                          </div>
+                        ))}
+                        <Link
+                          to="/admissions"
+                          search={{} as any}
+                          className="group relative my-5 inline-flex w-full items-center justify-center overflow-hidden rounded-none bg-primary px-5 py-3 text-[13px] font-bold text-primary-foreground shadow transition-colors hover:text-background sm:hidden font-oswald uppercase tracking-wider after:absolute after:inset-0 after:top-full after:bg-foreground after:transition-all after:duration-300 after:ease-[cubic-bezier(0.22,1,0.36,1)] hover:after:top-0"
+                          onClick={closeAll}
+                        >
+                          <span className="relative z-10">Apply 2026-27</span>
+                        </Link>
+                        <div className="flex items-center justify-between py-4 border-t border-foreground/10 mt-4">
+                          <span className="text-[15px] font-bold uppercase tracking-widest text-foreground/80 font-oswald">Appearance</span>
+                          <ThemeToggle />
+                        </div>
+                      </div>
+
+                      <div className="w-full h-px bg-foreground/10 mb-8" />
+
+                      {/* Explore Additional Links */}
+                      <h2 className="mb-6 text-xl font-bold uppercase tracking-widest text-foreground/50 font-oswald">Explore MSAJCE</h2>
+                      <div className="flex flex-col font-oswald">
+                        {moreMenuData.map((section) => (
+                          <div key={section.title} className="border-b border-foreground/10 last:border-b-0">
                             <button
-                              type="button"
-                              onClick={() => setActivePanel(item.id)}
+                              onClick={() => setActivePanel(section.title)}
                               className="flex w-full items-center justify-between py-4 text-[15px] font-bold uppercase tracking-widest text-foreground/80 hover:text-primary font-oswald"
                             >
-                              {item.label}
+                              {section.title}
                               <span className="text-xl leading-none font-sans">›</span>
                             </button>
-                          ) : (
-                            <Link to={item.to} onClick={closeAll} className="block py-4 text-[15px] font-bold uppercase tracking-widest text-foreground/80 hover:text-primary font-oswald">
-                              {item.label}
-                            </Link>
-                          )}
-                        </div>
-                      ))}
-                      <Link
-                        to="/admissions"
-                        search={{} as any}
-                        className="group relative my-5 inline-flex w-full items-center justify-center overflow-hidden rounded-none bg-primary px-5 py-3 text-[13px] font-bold text-primary-foreground shadow transition-colors hover:text-background sm:hidden font-oswald uppercase tracking-wider after:absolute after:inset-0 after:top-full after:bg-foreground after:transition-all after:duration-300 after:ease-[cubic-bezier(0.22,1,0.36,1)] hover:after:top-0"
-                        onClick={closeAll}
-                      >
-                        <span className="relative z-10">Apply 2026-27</span>
-                      </Link>
-                      <div className="flex items-center justify-between py-4 border-t border-foreground/10 mt-4">
-                        <span className="text-[15px] font-bold uppercase tracking-widest text-foreground/80 font-oswald">Appearance</span>
-                        <ThemeToggle />
+                          </div>
+                        ))}
                       </div>
-                    </div>
-
-                    <div className="w-full h-px bg-foreground/10 mb-8" />
-
-                    {/* Explore Additional Links */}
-                    <h2 className="mb-6 text-xl font-bold uppercase tracking-widest text-foreground/50 font-oswald">Explore MSAJCE</h2>
-                    <div className="flex flex-col font-oswald">
-                      {moreMenuData.map((section) => (
-                        <div key={section.title} className="border-b border-foreground/10 last:border-b-0">
-                          <button
-                            onClick={() => setActivePanel(section.title)}
-                            className="flex w-full items-center justify-between py-4 text-[15px] font-bold uppercase tracking-widest text-foreground/80 hover:text-primary font-oswald"
-                          >
-                            {section.title}
-                            <span className="text-xl leading-none font-sans">›</span>
-                          </button>
-                        </div>
-                      ))}
-                    </div>
-                  </motion.div>
-                ) : (
-                  <motion.div
-                    key={activePanel}
-                    initial={{ opacity: 0, x: 10 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    exit={{ opacity: 0, x: 10 }}
-                    transition={{ duration: 0.2 }}
-                    className="w-full font-oswald"
-                  >
-                    <button
-                      onClick={() => setActivePanel("main")}
-                      className="mb-8 flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-foreground/50 hover:text-primary font-oswald"
+                    </motion.div>
+                  ) : (
+                    <motion.div
+                      key={activePanel}
+                      initial={{ opacity: 0, x: 10 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      exit={{ opacity: 0, x: 10 }}
+                      transition={{ duration: 0.2 }}
+                      className="w-full font-oswald"
                     >
-                      <span className="text-xl leading-none font-sans">‹</span> Back
-                    </button>
+                      <button
+                        onClick={() => setActivePanel("main")}
+                        className="mb-8 flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-foreground/50 hover:text-primary font-oswald"
+                      >
+                        <span className="text-xl leading-none font-sans">‹</span> Back
+                      </button>
 
-                    {/* Render active item content */}
-                    {(() => {
-                      const navItem = nav.find(n => n.id === activePanel);
-                      if (navItem?.cols) {
-                        return (
-                          <div>
-                            <h2 className="mb-8 text-2xl font-black uppercase tracking-tight text-primary font-oswald">{navItem.label}</h2>
-                            <div className="space-y-8">
-                              {navItem.cols.map(col => (
-                                <div key={col.title}>
-                                  <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-primary font-oswald">{col.title}</p>
-                                  <ul className="space-y-4">
-                                    {col.links.map(link => (
-                                      <li key={link.label}>
-                                        <PaneLink link={link} onClick={closeAll} />
-                                      </li>
-                                    ))}
-                                  </ul>
-                                </div>
-                              ))}
+                      {/* Render active item content */}
+                      {(() => {
+                        const navItem = nav.find(n => n.id === activePanel);
+                        if (navItem?.cols) {
+                          return (
+                            <div>
+                              <h2 className="mb-8 text-2xl font-black uppercase tracking-tight text-primary font-oswald">{navItem.label}</h2>
+                              <div className="space-y-8">
+                                {navItem.cols.map(col => (
+                                  <div key={col.title}>
+                                    <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.16em] text-primary font-oswald">{col.title}</p>
+                                    <ul className="space-y-4">
+                                      {col.links.map(link => (
+                                        <li key={link.label}>
+                                          <PaneLink link={link} onClick={closeAll} />
+                                        </li>
+                                      ))}
+                                    </ul>
+                                  </div>
+                                ))}
+                              </div>
                             </div>
-                          </div>
-                        );
-                      }
+                          );
+                        }
 
-                      const moreItem = moreMenuData.find(m => m.title === activePanel);
-                      if (moreItem) {
-                        return (
-                          <div>
-                            <h2 className="mb-8 text-2xl font-black uppercase tracking-tight text-primary font-oswald">{moreItem.title}</h2>
-                            <ul className="space-y-5">
-                              {moreItem.links.map(link => (
-                                <li key={link.label}>
-                                  {link.to ? (
-                                    <Link to={link.to} onClick={closeAll} className="text-[15px] font-bold leading-tight text-foreground hover:text-primary font-oswald uppercase tracking-wider">{link.label}</Link>
-                                  ) : (
-                                    <a href={link.href} onClick={closeAll} target="_blank" rel="noopener noreferrer" className="text-[15px] font-bold leading-tight text-foreground hover:text-primary font-oswald uppercase tracking-wider">{link.label}</a>
-                                  )}
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        );
-                      }
-                      return null;
-                    })()}
-                  </motion.div>
-                )}
-              </AnimatePresence>
+                        const moreItem = moreMenuData.find(m => m.title === activePanel);
+                        if (moreItem) {
+                          return (
+                            <div>
+                              <h2 className="mb-8 text-2xl font-black uppercase tracking-tight text-primary font-oswald">{moreItem.title}</h2>
+                              <ul className="space-y-5">
+                                {moreItem.links.map(link => (
+                                  <li key={link.label}>
+                                    {link.to ? (
+                                      <Link to={link.to} onClick={closeAll} className="text-[15px] font-bold leading-tight text-foreground hover:text-primary font-oswald uppercase tracking-wider">{link.label}</Link>
+                                    ) : (
+                                      <a href={link.href} onClick={closeAll} target="_blank" rel="noopener noreferrer" className="text-[15px] font-bold leading-tight text-foreground hover:text-primary font-oswald uppercase tracking-wider">{link.label}</a>
+                                    )}
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          );
+                        }
+                        return null;
+                      })()}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
             </div>
-          </div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </>
   );
 }

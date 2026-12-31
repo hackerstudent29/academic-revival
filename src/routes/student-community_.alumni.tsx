@@ -1383,7 +1383,7 @@ function AlumniPage() {
         }}
       />
 
-      <div className="flex-1 pt-0 md:pt-1">
+      <div className="flex-1 pt-0">
         {/* ========================================================================= */}
         {/* 1. DYNAMIC HERO BANNER: Full Hero for Overview, Compact for Other Tabs    */}
         {/* ========================================================================= */}

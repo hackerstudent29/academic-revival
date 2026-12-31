@@ -193,7 +193,7 @@ function TedxPage() {
   };
 
   return (
-    <main className="min-h-screen bg-background text-foreground pt-0 md:pt-1">
+    <main className="min-h-screen bg-background text-foreground pt-0">
       {/* ========================================================================= */}
       {/* HERO BANNER: Vision & Mission Style Minimal Flush Docked Title            */}
       {/* ========================================================================= */}

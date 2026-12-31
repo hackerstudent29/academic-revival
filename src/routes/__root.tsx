@@ -151,10 +151,10 @@ function RootComponent() {
         <ChatbotWidget botUrl="https://nvidia-powered-rag.vercel.app" />
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
         <div className="bg-background text-foreground max-w-full w-full min-h-screen flex flex-col">
+          {!isCreditsPage && <SiteHeader />}
           <div 
             className="site-main-canvas relative z-10 flex min-h-screen flex-col shadow-2xl w-full bg-background"
           >
-            {!isCreditsPage && <SiteHeader />}
             <div className="flex flex-1 flex-col">
               <Outlet />
             </div>

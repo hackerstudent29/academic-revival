@@ -484,7 +484,7 @@ function CentralLibraryPage() {
         onTitleClick={handleTitleClick}
       />
 
-      <div className="flex-1 pt-0 md:pt-1">
+      <div className="flex-1 pt-0">
         {/* ========================================================================= */}
         {/* 2. HERO BANNER: Standard Bottom-Docked Theme-Adaptive Frame Banner        */}
         {/* ========================================================================= */}

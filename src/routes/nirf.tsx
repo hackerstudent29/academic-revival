@@ -101,7 +101,7 @@ function NIRF() {
 
   return (
     <main className="bg-white dark:bg-[#121214] text-foreground font-libre antialiased min-h-screen flex flex-col selection:bg-primary selection:text-white">
-      <div className="flex-1 pt-0 md:pt-1">
+      <div className="flex-1 pt-0">
         {/* ========================================================================= */}
         {/* 1. HERO BANNER: Standard Bottom-Docked Theme-Adaptive Frame Banner        */}
         {/* ========================================================================= */}

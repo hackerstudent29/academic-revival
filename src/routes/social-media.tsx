@@ -160,7 +160,7 @@ function SocialMediaPage() {
   };
 
   return (
-    <main className="relative bg-background min-h-screen text-foreground overflow-hidden max-w-full pt-0 md:pt-1">
+    <main className="relative bg-background min-h-screen text-foreground overflow-hidden max-w-full pt-0">
       {/* Editorial Watermark */}
       <div className="absolute right-0 top-[120px] text-[16vw] font-black text-foreground/[0.02] select-none pointer-events-none uppercase leading-none font-sans tracking-tighter overflow-hidden">
         SOCIAL

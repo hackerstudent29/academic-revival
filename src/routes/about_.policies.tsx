@@ -79,7 +79,7 @@ const policiesList = [
 
 export function InstitutionalPoliciesPage() {
   return (
-    <main className="bg-white dark:bg-[#121214] text-foreground min-h-screen pt-0 md:pt-1 font-sans selection:bg-primary selection:text-white">
+    <main className="bg-white dark:bg-[#121214] text-foreground min-h-screen pt-0 font-sans selection:bg-primary selection:text-white">
       {/* ========================================================================= */}
       {/* 1. HERO BANNER: Standard MSAJCE Hero (Title Docked Flush at Bottom)       */}
       {/* ========================================================================= */}

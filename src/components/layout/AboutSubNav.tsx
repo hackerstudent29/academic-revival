@@ -35,7 +35,7 @@ export function AboutSubNav() {
   return (
     <nav
       className={`sticky z-40 w-full transition-[top] duration-300 ease-out bg-background/85 dark:bg-[#121214]/85 backdrop-blur-xl border-t border-b border-border/80 dark:border-white/10 shadow-xs ${
-        !isHeaderHidden ? "top-[58px] md:top-[70px]" : "top-0"
+        !isHeaderHidden ? "top-[56px] md:top-[64px]" : "top-0"
       }`}
     >
       <div className="mx-auto max-w-[1440px] px-3.5 sm:px-6 md:px-8 xl:px-12 py-1.5 sm:py-2 min-h-[38px] md:min-h-[44px] flex items-center justify-between gap-2">
